@@ -29,19 +29,27 @@
 flowchart TB
     subgraph Research ["1. Data & Research Pipeline"]
         direction LR
-        A[Broker APIs<br/>Sahi · Fyers] --> B[(Raw store<br/>never edited)]
-        B --> C[Cleaning &<br/>exchange calendar]
-        C --> D[Market structure<br/>ORB · OB · sweeps · BoS]
-        D --> E[Backtester<br/>costs + out-of-sample]
-        E --> F[Reports]
+        A[Broker APIs<br/>Sahi · Fyers]:::data --> B[(Raw store<br/>never edited)]:::store
+        B --> C[Cleaning &<br/>exchange calendar]:::process
+        C --> D[Market structure<br/>ORB · OB · sweeps · BoS]:::process
+        D --> E[Backtester<br/>costs + out-of-sample]:::process
+        E --> F[Reports]:::process
     end
 
     subgraph Live ["2. Live Operations (Later)"]
         direction LR
-        G[Execution] -.telemetry.-> H[Telegram Bot<br/>Fills · P&L · Health]
+        G[Execution]:::live -.telemetry.-> H[Telegram Bot<br/>Fills · P&L · Health]:::bot
     end
 
     F -.later.-> G
+
+    classDef data fill:#0d1f33,stroke:#00d8ff,stroke-width:1.5px,color:#e6edf3
+    classDef store fill:#132a46,stroke:#38bdf8,stroke-width:2px,color:#ffffff
+    classDef process fill:#0f172a,stroke:#3b82f6,stroke-width:1.5px,color:#e6edf3
+    classDef live fill:#1e1b4b,stroke:#818cf8,stroke-width:1.5px,color:#e6edf3
+    classDef bot fill:#0c2d48,stroke:#26A5E4,stroke-width:2px,color:#ffffff
+    style Research fill:#090d16,stroke:#1e2d42,stroke-width:1px,color:#00d8ff
+    style Live fill:#090d16,stroke:#1e2d42,stroke-width:1px,color:#818cf8
 ```
 
 **Progress**
