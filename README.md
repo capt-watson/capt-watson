@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png" alt="Capt. Shekhar Upadhyay — Master Mariner & Quant Algorithmic Trader" width="100%" />
+</p>
+
 # Capt. Shekhar Upadhyay ⚓📈
 
 **Master Mariner · 40+ years in the markets · building my own quant trading system in Python**
