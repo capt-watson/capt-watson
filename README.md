@@ -26,14 +26,22 @@
 ## 🛠️ What I'm building
 
 ```mermaid
-flowchart LR
-    A[Broker APIs<br/>Sahi · Fyers] --> B[(Raw store<br/>never edited)]
-    B --> C[Cleaning &<br/>exchange calendar]
-    C --> D[Market structure<br/>ORB · OB · sweeps · BoS]
-    D --> E[Backtester<br/>costs + out-of-sample]
-    E --> F[Reports]
-    F -.later.-> G[Execution]
-    G -.telemetry.-> H[Telegram Bot<br/>Fills · P&L · Health]
+flowchart TB
+    subgraph Research ["1. Data & Research Pipeline"]
+        direction LR
+        A[Broker APIs<br/>Sahi · Fyers] --> B[(Raw store<br/>never edited)]
+        B --> C[Cleaning &<br/>exchange calendar]
+        C --> D[Market structure<br/>ORB · OB · sweeps · BoS]
+        D --> E[Backtester<br/>costs + out-of-sample]
+        E --> F[Reports]
+    end
+
+    subgraph Live ["2. Live Operations (Later)"]
+        direction LR
+        G[Execution] -.telemetry.-> H[Telegram Bot<br/>Fills · P&L · Health]
+    end
+
+    F -.later.-> G
 ```
 
 **Progress**
