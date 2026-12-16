@@ -75,6 +75,7 @@ flowchart LR
 [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/Larry-Westman)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shekhar.upadhyay@icloud.com)
 ![Discord](https://img.shields.io/badge/Discord-shiv__parvati-5865F2?logo=discord&logoColor=white&labelColor=5865F2)
+[![Telegram](https://img.shields.io/badge/Telegram-FNO__TradEbot-26A5E4?logo=telegram&logoColor=white&labelColor=26A5E4)](https://t.me/FNO_TradEbot)
 
 ---
 
