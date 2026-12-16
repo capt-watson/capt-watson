@@ -74,7 +74,7 @@ flowchart LR
 [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/13491285)
 [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/Larry-Westman)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shekhar.upadhyay@icloud.com)
-[![Email](https://img.shields.io/badge/Discord-shiv__parvati-5865F2.svg?style=for-the-badge&logo=discord&logoColor=whitem)
+[![Discord](https://img.shields.io/badge/Discord-shiv__parvati-5865F2.svg?logo=discord&logoColor=whit)
 
 ---
 
