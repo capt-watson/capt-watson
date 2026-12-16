@@ -33,6 +33,7 @@ flowchart LR
     D --> E[Backtester<br/>costs + out-of-sample]
     E --> F[Reports]
     F -.later.-> G[Execution]
+    G -.telemetry.-> H[Telegram Bot<br/>Fills · P&L · Health]
 ```
 
 **Progress**
